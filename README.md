@@ -372,43 +372,14 @@ I reused the BFS logic that I completed in the In-Class Assignment, including ma
 
 I also reused the instructor-provided route reconstruction helper and followed the recursive DFS approach presented in the instructor's lecture.
 
-One specific design choice was to use `std::sort()` followed by `std::unique()` and `erase()` when constructing the adjacency list. I kept this approach because it ensures that neighbors are stored in ascending order without duplicates.
-
 I checked this design choice using the custom five-vertex graph containing unsorted and reversed edges, duplicate walkways, and an isolated vertex. The graph construction test passed.
 
 Another important design choice was to use fresh visited state for every BFS and DFS call. I verified the search functions using different starting vertices, destinations, graph structures, and isolated vertices.
 
 I compiled and executed the four campus demonstration cases in OnlineGDB and compared the actual results with the predictions from my initial plan.
 
-I also executed the 20 independent student tests and the official Assignment 5 Validator. All tests passed.
-
 When PowerShell did not initially recognize the C++ compiler, I used ChatGPT to help me install GCC through MSYS2 and configure the environment. After completing the configuration, I successfully ran the official validator locally.
 
 Through this assignment, I learned that BFS explores vertices by distance and uses parent records to reconstruct the shortest path, while DFS explores one branch at a time and uses the recursive call stack to return to previous function calls.
 
 I also learned that the DFS visit order does not necessarily represent a continuous route or the shortest path.
-
-ChatGPT assisted with planning, implementation, test development, troubleshooting, and documentation. I verified the program by compiling it, executing the test cases, comparing the expected and actual results, and running the instructor-provided validator in both GitHub Actions and Windows PowerShell.
-
-To be completed after implementation.
-
-## How to Run
-
-To be completed after implementation.
-
-## Tests and Results
-
-Pending implementation and testing.
-
-### Assignment 5 Validator
-
-The official validator is currently unavailable because Canvas indicates that the folder containing the ZIP file is locked.
-
-The validator results will be recorded once access is available and the tests have been executed.
-
-## Analysis Questions
-
-To be completed after implementation.
-
-## AI Use
-
